@@ -8,10 +8,13 @@ on:
     paths:
       - projects.json
       - projects.schema.json
+      - compat-matrix.json
+      - COMPATIBILITY.md
       - pyproject.toml
       - uv.lock
-      - scripts/sort_projects.py
-      - scripts/generate_readme.py
+      - package.json
+      - tsconfig.json
+      - scripts/**
       - tests/**
       - .github/workflows/validate.yml
 
@@ -47,3 +50,15 @@ jobs:
 
       - name: Test README generation
         run: uv run pytest
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+
+      - name: Install Bun dependencies
+        run: bun install
+
+      - name: Typecheck & verify compatibility matrix
+        run: |
+          bun run check
+          bun run matrix:check
+          bun test

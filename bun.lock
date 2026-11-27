@@ -1,0 +1,22 @@
+{
+  "lockfileVersion": 2,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "@aphrody/gpui-store",
+      "devDependencies": {
+        "@aphrody/bun-types": "https://github.com/aphrody-labs/aphrody-kit/releases/download/v0.4.0/aphrody-bun-types-0.4.0.tgz",
+        "@types/bun": "https://github.com/aphrody-labs/aphrody-kit/releases/download/v0.4.0/aphrody-bun-types-0.4.0.tgz",
+      },
+    },
+  },
+  "packages": {
+    "@aphrody/bun-types": ["@aphrody/bun-types@https://github.com/aphrody-labs/aphrody-kit/releases/download/v0.4.0/aphrody-bun-types-0.4.0.tgz", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-QvOHXPV0/enn9IcFea0TovRPNISQp+VNDw5IjxNgIKQj4J8aSHbCTFrmqbVgFNfVIHvIbEM5sG/UerkhIfEbXA=="],
+
+    "@types/bun": ["@aphrody/bun-types@https://github.com/aphrody-labs/aphrody-kit/releases/download/v0.4.0/aphrody-bun-types-0.4.0.tgz", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-QvOHXPV0/enn9IcFea0TovRPNISQp+VNDw5IjxNgIKQj4J8aSHbCTFrmqbVgFNfVIHvIbEM5sG/UerkhIfEbXA=="],
+
+    "@types/node": ["@types/node@26.6.11", "", { "dependencies": { "undici-types": "~8.9.0" } }, "sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ=="],
+
+    "undici-types": ["undici-types@8.9.0", "", {}, "sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg=="],
+  }
+}

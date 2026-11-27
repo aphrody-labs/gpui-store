@@ -10,6 +10,13 @@
       "description": "A native macOS app (Rust/GPUI, Go daemon) for running Claude Code, Codex, and other coding agents in real terminals grouped by project and git worktree, with working/needs-you/done status, diff review beside the terminal, and a native iOS app over Tailscale."
     },
     {
+      "name": "Aphrody",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/aphrody-labs/aphrody",
+      "description": "Unified Rust, Bun, and GPUI/WGPU engineering workbench with native terminal integration, MCP agent orchestration, and cross-platform desktop/WebGPU runtime."
+    },
+    {
       "name": "Arbor",
       "category": "Apps",
       "subcategory": "Developer Tools",
@@ -1061,6 +1068,13 @@
       "description": "An environment for programmatically animating images, videos, and slideshows in the Monocurl language."
     },
     {
+      "name": "nie",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/aphrody-labs/nie",
+      "description": "High-performance native media and interactive emulation suite built with Rust, GPUI, and WebGPU."
+    },
+    {
       "name": "opencut",
       "category": "Apps",
       "subcategory": "Media",
@@ -1302,6 +1316,12 @@
       "url": "https://github.com/Augani/adabraka-ui",
       "image": "https://raw.githubusercontent.com/Augani/adabraka-ui/main/docs/assets/images/music-player.png",
       "description": "UI components for building beautiful desktop applications."
+    },
+    {
+      "name": "aphrody-craft-gpui",
+      "category": "Libraries",
+      "url": "https://github.com/aphrody-labs/aphrody-kit",
+      "description": "Headless-first creative UI engine and GPUI/WebGPU/egui-interoperable contract: OKLab/OKLCH perceptual color, Tracked<T> revision-keyed memoization, sandboxed CommandRegistry & AccessKit-aligned semantic trees, NullGpuProvider/RGBA8 frame diffing, and gpui_web IME/OffscreenCanvas primitives."
     },
     {
       "name": "Base GPUI",

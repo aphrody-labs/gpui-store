@@ -1,0 +1,7 @@
+{
+  "extends": "@aphrody/bun-types/tsconfig",
+  "compilerOptions": {
+    "noEmit": true
+  },
+  "include": ["scripts/**/*.ts", "tests/**/*.ts"]
+}

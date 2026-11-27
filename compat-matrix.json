@@ -1,0 +1,2531 @@
+{
+  "schemaVersion": 1,
+  "source": "projects.json",
+  "summary": {
+    "totalProjects": 208,
+    "byCategory": {
+      "Apps": 165,
+      "Libraries": 33,
+      "Tooling": 8,
+      "Resources": 2
+    },
+    "byReadiness": {
+      "web-native": 12,
+      "wgpu-portable": 15,
+      "headless-portable": 23,
+      "desktop-bound": 156,
+      "non-code": 2
+    },
+    "byTier": {
+      "aphrody-labs": 3,
+      "zed-official": 2,
+      "community": 203
+    },
+    "bySignal": {
+      "wgpu": 7,
+      "wasm-web": 12,
+      "mcp-agent": 47,
+      "components": 27,
+      "terminal": 29,
+      "editor-ide": 45,
+      "database": 14,
+      "media-creative": 34,
+      "mobile": 9,
+      "headless": 39
+    }
+  },
+  "entries": [
+    {
+      "name": "Anywhere",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/mingo023/anywhere",
+      "githubRepo": "mingo023/anywhere",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "terminal",
+        "editor-ide",
+        "mobile",
+        "headless"
+      ]
+    },
+    {
+      "name": "Aphrody",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/aphrody-labs/aphrody",
+      "githubRepo": "aphrody-labs/aphrody",
+      "tier": "aphrody-labs",
+      "gpuiWebReadiness": "web-native",
+      "signals": [
+        "wgpu",
+        "wasm-web",
+        "mcp-agent",
+        "terminal",
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "Arbor",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/penso/arbor",
+      "githubRepo": "penso/arbor",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "arc",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/Muhammad-Owais-Warsi/arc",
+      "githubRepo": "Muhammad-Owais-Warsi/arc",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "Bare Compare",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://barecompare.app",
+      "githubRepo": null,
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "editor-ide",
+        "media-creative"
+      ]
+    },
+    {
+      "name": "BarSQL",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/Bare7a/BarSQL",
+      "githubRepo": "Bare7a/BarSQL",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "database",
+        "headless"
+      ]
+    },
+    {
+      "name": "based",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/pavi2410/based",
+      "githubRepo": "pavi2410/based",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "editor-ide",
+        "database"
+      ]
+    },
+    {
+      "name": "Baudrun",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/packetThrower/Baudrun",
+      "githubRepo": "packetThrower/Baudrun",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "terminal"
+      ]
+    },
+    {
+      "name": "Blackholes",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/andygeek/blackholes",
+      "githubRepo": "andygeek/blackholes",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "Codux",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/duxweb/codux",
+      "githubRepo": "duxweb/codux",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "terminal",
+        "mobile",
+        "headless"
+      ]
+    },
+    {
+      "name": "DbCat",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://dbcat.forzens.com/",
+      "githubRepo": null,
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "database",
+        "headless"
+      ]
+    },
+    {
+      "name": "DBDelve",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/ShayanAbbas1/dbdelve",
+      "githubRepo": "ShayanAbbas1/dbdelve",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "database"
+      ]
+    },
+    {
+      "name": "DBFlux",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/0xErwin1/dbflux",
+      "githubRepo": "0xErwin1/dbflux",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "database"
+      ]
+    },
+    {
+      "name": "dbui",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/JosueRhea/dbui",
+      "githubRepo": "JosueRhea/dbui",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "editor-ide",
+        "database"
+      ]
+    },
+    {
+      "name": "Delta",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://delta.dev/",
+      "githubRepo": null,
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "Eleven",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/Zfinix/eleven",
+      "githubRepo": "Zfinix/eleven",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "mobile"
+      ]
+    },
+    {
+      "name": "Farcaster",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/behzade/farcaster",
+      "githubRepo": "behzade/farcaster",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "terminal"
+      ]
+    },
+    {
+      "name": "FluxDB",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/fluxdb-alt/fluxDB",
+      "githubRepo": "fluxdb-alt/fluxDB",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "database"
+      ]
+    },
+    {
+      "name": "Fulgur",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/fulgur-app/Fulgur",
+      "githubRepo": "fulgur-app/Fulgur",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "GetCat",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/finch-xu/GetCat",
+      "githubRepo": "finch-xu/GetCat",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "GitComet",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/Auto-Explore/GitComet",
+      "githubRepo": "Auto-Explore/GitComet",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "Hadron",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/s0lda/hadron",
+      "githubRepo": "s0lda/hadron",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "helix-gpui",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/polachok/helix-gpui",
+      "githubRepo": "polachok/helix-gpui",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "Herdr GUI",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/undivisible/herdr-gui",
+      "githubRepo": "undivisible/herdr-gui",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "hi5",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/jondot/hi5",
+      "githubRepo": "jondot/hi5",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "hunk",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/smolcars/hunk",
+      "githubRepo": "smolcars/hunk",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "insensical",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://insensical.com",
+      "githubRepo": null,
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "terminal"
+      ]
+    },
+    {
+      "name": "JayJay",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/hewigovens/jayjay",
+      "githubRepo": "hewigovens/jayjay",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "terminal"
+      ]
+    },
+    {
+      "name": "Kitten",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://mittai.app/kitten/beta",
+      "githubRepo": null,
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "Krad ADE",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/joordih/krad-ade",
+      "githubRepo": "joordih/krad-ade",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "terminal",
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "Krill",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/craftowen/krill",
+      "githubRepo": "craftowen/krill",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "terminal",
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "lgtm",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/ellie/lgtm",
+      "githubRepo": "ellie/lgtm",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "Lumi",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/CES-Ltd/Lumi",
+      "githubRepo": "CES-Ltd/Lumi",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent"
+      ]
+    },
+    {
+      "name": "MAO",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://trymao.dev/",
+      "githubRepo": null,
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "terminal",
+        "editor-ide",
+        "media-creative",
+        "headless"
+      ]
+    },
+    {
+      "name": "Matcha",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/kakilangit/matcha",
+      "githubRepo": "kakilangit/matcha",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "editor-ide",
+        "headless"
+      ]
+    },
+    {
+      "name": "mobie-studio",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/bayazidsustami/mobie-studio",
+      "githubRepo": "bayazidsustami/mobie-studio",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "mobile"
+      ]
+    },
+    {
+      "name": "Monoprint",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/ozanvos/monoprint",
+      "githubRepo": "ozanvos/monoprint",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "headless"
+      ]
+    },
+    {
+      "name": "Navop",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/feigeCode/navop",
+      "githubRepo": "feigeCode/navop",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "terminal"
+      ]
+    },
+    {
+      "name": "Noverterm",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/noverwork/noverterm",
+      "githubRepo": "noverwork/noverterm",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "terminal",
+        "headless"
+      ]
+    },
+    {
+      "name": "NyaTerm",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/nyakang/nyaterm",
+      "githubRepo": "nyakang/nyaterm",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "terminal"
+      ]
+    },
+    {
+      "name": "o8",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/o8-run/o8",
+      "githubRepo": "o8-run/o8",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "Omnigraph Studio",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/modernrelay/omnigraph-studio",
+      "githubRepo": "modernrelay/omnigraph-studio",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "OpenMango",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/ggagosh/openmango",
+      "githubRepo": "ggagosh/openmango",
+      "tier": "community",
+      "gpuiWebReadiness": "wgpu-portable",
+      "signals": [
+        "wgpu",
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "OxideTerm",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/AnalyseDeCircuit/oxideterm",
+      "githubRepo": "AnalyseDeCircuit/oxideterm",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "terminal",
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "OxiMux",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/nhtera/OxiMux",
+      "githubRepo": "nhtera/OxiMux",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "editor-ide",
+        "headless"
+      ]
+    },
+    {
+      "name": "pgui",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/duanebester/pgui",
+      "githubRepo": "duanebester/pgui",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "database"
+      ]
+    },
+    {
+      "name": "Pi GPUI",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/bytesbay/pi-gpui",
+      "githubRepo": "bytesbay/pi-gpui",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent"
+      ]
+    },
+    {
+      "name": "postman-gpui",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/847850277/postman-gpui",
+      "githubRepo": "847850277/postman-gpui",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "Probe",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/crizant/probe",
+      "githubRepo": "crizant/probe",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "editor-ide",
+        "headless"
+      ]
+    },
+    {
+      "name": "Pulsar-Native",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/Far-Beyond-Pulsar/Pulsar-Native",
+      "githubRepo": "Far-Beyond-Pulsar/Pulsar-Native",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "Rabbitty",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/mauscoelho/rabbitty-app",
+      "githubRepo": "mauscoelho/rabbitty-app",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "terminal",
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "RED",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/vojir-mikulas/red",
+      "githubRepo": "vojir-mikulas/red",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "database"
+      ]
+    },
+    {
+      "name": "Request Eagle",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/gregor-tokarev/request-eagle",
+      "githubRepo": "gregor-tokarev/request-eagle",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "Resolved",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/zkillua00/resolved",
+      "githubRepo": "zkillua00/resolved",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "headless"
+      ]
+    },
+    {
+      "name": "Reviu",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/reviu-dev/reviu",
+      "githubRepo": "reviu-dev/reviu",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "Runner",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/yicheng47/runner",
+      "githubRepo": "yicheng47/runner",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "terminal",
+        "headless"
+      ]
+    },
+    {
+      "name": "Sailry",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/sailry/sailry-harness",
+      "githubRepo": "sailry/sailry-harness",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "mobile",
+        "headless"
+      ]
+    },
+    {
+      "name": "setu",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/bajrangCoder/setu",
+      "githubRepo": "bajrangCoder/setu",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "shellwing",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/hivepaas/shellwing",
+      "githubRepo": "hivepaas/shellwing",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "terminal"
+      ]
+    },
+    {
+      "name": "Shepherd",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/freethinkel/shepherd",
+      "githubRepo": "freethinkel/shepherd",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "terminal"
+      ]
+    },
+    {
+      "name": "Sikemux",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/nodelike/sikemux",
+      "githubRepo": "nodelike/sikemux",
+      "tier": "community",
+      "gpuiWebReadiness": "web-native",
+      "signals": [
+        "wasm-web",
+        "mcp-agent",
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "SQLly",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://sqlly.app/",
+      "githubRepo": null,
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "database",
+        "headless"
+      ]
+    },
+    {
+      "name": "SSHL",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/qfdk/sshl",
+      "githubRepo": "qfdk/sshl",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "terminal",
+        "headless"
+      ]
+    },
+    {
+      "name": "SyZyGy",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/ppmpreetham/syzygy",
+      "githubRepo": "ppmpreetham/syzygy",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "tablex",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/tablex-org/tablex",
+      "githubRepo": "tablex-org/tablex",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "database",
+        "headless"
+      ]
+    },
+    {
+      "name": "Tellal",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/cengizhankose/tellal",
+      "githubRepo": "cengizhankose/tellal",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent"
+      ]
+    },
+    {
+      "name": "termy",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/lassejlv/termy",
+      "githubRepo": "lassejlv/termy",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "terminal"
+      ]
+    },
+    {
+      "name": "tern",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/your-moon/tern",
+      "githubRepo": "your-moon/tern",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "terminal",
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "TokenMonitor",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/iFence/TokenMonitor",
+      "githubRepo": "iFence/TokenMonitor",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent"
+      ]
+    },
+    {
+      "name": "tty7",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/l0ng-ai/tty7",
+      "githubRepo": "l0ng-ai/tty7",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "terminal",
+        "headless"
+      ]
+    },
+    {
+      "name": "Unreal Hub",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/Mossworm/unreal-hub",
+      "githubRepo": "Mossworm/unreal-hub",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "Vibex",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/vibex-ai/vibex",
+      "githubRepo": "vibex-ai/vibex",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "editor-ide",
+        "mobile",
+        "headless"
+      ]
+    },
+    {
+      "name": "VT Code",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/vinhnx/VTCode",
+      "githubRepo": "vinhnx/VTCode",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "terminal",
+        "headless"
+      ]
+    },
+    {
+      "name": "Waku",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/egoist/waku",
+      "githubRepo": "egoist/waku",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "WEEP",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/ragtux/WEEP",
+      "githubRepo": "ragtux/WEEP",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "components",
+        "terminal",
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "Windissect",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/razecrs/windissect",
+      "githubRepo": "razecrs/windissect",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "WSP",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/wsp-labs/wsp",
+      "githubRepo": "wsp-labs/wsp",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "headless"
+      ]
+    },
+    {
+      "name": "Zaku",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/buildzaku/zaku",
+      "githubRepo": "buildzaku/zaku",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "zed",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/zed-industries/zed",
+      "githubRepo": "zed-industries/zed",
+      "tier": "zed-official",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "zedis",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/vicanso/zedis",
+      "githubRepo": "vicanso/zedis",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "database"
+      ]
+    },
+    {
+      "name": "Zeron",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/zeronsh/comet",
+      "githubRepo": "zeronsh/comet",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent"
+      ]
+    },
+    {
+      "name": "Zest",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/dungmv/zest",
+      "githubRepo": "dungmv/zest",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "zlyph",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/douglance/zlyph",
+      "githubRepo": "douglance/zlyph",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "zqlz",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/samurmaykrr/zqlz",
+      "githubRepo": "samurmaykrr/zqlz",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "editor-ide",
+        "database"
+      ]
+    },
+    {
+      "name": "Arke",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/Koimsurai/Arke",
+      "githubRepo": "Koimsurai/Arke",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "components"
+      ]
+    },
+    {
+      "name": "Aviary",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/Catvert/aviary",
+      "githubRepo": "Catvert/aviary",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "Bible Reader",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/bryaneaton13/bible-reader-desktop",
+      "githubRepo": "bryaneaton13/bible-reader-desktop",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "bmo",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/rubbieKelvin/bmo",
+      "githubRepo": "rubbieKelvin/bmo",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "coop",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/lumehq/coop",
+      "githubRepo": "lumehq/coop",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "dicto",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/logi-camp/dicto",
+      "githubRepo": "logi-camp/dicto",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "Fast Forward",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/gaauwe/fast-forward",
+      "githubRepo": "gaauwe/fast-forward",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "Filetree",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/Graham-04/filetree.app",
+      "githubRepo": "Graham-04/filetree.app",
+      "tier": "community",
+      "gpuiWebReadiness": "web-native",
+      "signals": [
+        "wasm-web"
+      ]
+    },
+    {
+      "name": "Flowie",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/wesleyel/flowie",
+      "githubRepo": "wesleyel/flowie",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "GDS Files",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/GanDesktop/gds/tree/main/bin/files",
+      "githubRepo": "GanDesktop/gds",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "components",
+        "terminal"
+      ]
+    },
+    {
+      "name": "Glim",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/NeoPanic/Glim",
+      "githubRepo": "NeoPanic/Glim",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "components"
+      ]
+    },
+    {
+      "name": "gpui-todos",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/duanebester/gpui-todos",
+      "githubRepo": "duanebester/gpui-todos",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "Kantor",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/dzulfikar08/kantor",
+      "githubRepo": "dzulfikar08/kantor",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "Kimün",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/nico2sh/kimun",
+      "githubRepo": "nico2sh/kimun",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "components",
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "Latte Books",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/bloomsynth/latte-books",
+      "githubRepo": "bloomsynth/latte-books",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "headless"
+      ]
+    },
+    {
+      "name": "LokalBot",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/stevyhacker/LokalBot/tree/master/LinuxWindows",
+      "githubRepo": "stevyhacker/LokalBot",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "headless"
+      ]
+    },
+    {
+      "name": "Loungy",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/MatthiasGrandl/Loungy",
+      "githubRepo": "MatthiasGrandl/Loungy",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "Markdown Viewer",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/bryaneaton13/markdown-viewer",
+      "githubRepo": "bryaneaton13/markdown-viewer",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "components"
+      ]
+    },
+    {
+      "name": "Markraft",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/ahonn/markraft",
+      "githubRepo": "ahonn/markraft",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "components",
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "Matty",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/karyalabs/matty",
+      "githubRepo": "karyalabs/matty",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "mdoc",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/lawkitt/mdoc",
+      "githubRepo": "lawkitt/mdoc",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "components"
+      ]
+    },
+    {
+      "name": "Moeka",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://moeka.app/",
+      "githubRepo": null,
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "components",
+        "terminal",
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "NearWord",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://nearword.app/",
+      "githubRepo": null,
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent"
+      ]
+    },
+    {
+      "name": "nohrs",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/noh-rs/nohrs",
+      "githubRepo": "noh-rs/nohrs",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "Oxide",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/niklabh/oxide",
+      "githubRepo": "niklabh/oxide",
+      "tier": "community",
+      "gpuiWebReadiness": "web-native",
+      "signals": [
+        "wasm-web"
+      ]
+    },
+    {
+      "name": "Panoply",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/anzal1/panoply",
+      "githubRepo": "anzal1/panoply",
+      "tier": "community",
+      "gpuiWebReadiness": "web-native",
+      "signals": [
+        "wasm-web",
+        "media-creative"
+      ]
+    },
+    {
+      "name": "Quill",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/shinycake/quill",
+      "githubRepo": "shinycake/quill",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "reminder",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/LeadcodeDev/remindr",
+      "githubRepo": "LeadcodeDev/remindr",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "Rovar",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/cradiy/rovar",
+      "githubRepo": "cradiy/rovar",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "components",
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "rustyfiles",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/gelenmedya/rustyfiles",
+      "githubRepo": "gelenmedya/rustyfiles",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "terminal"
+      ]
+    },
+    {
+      "name": "Scoria",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/ragtux/Scoria",
+      "githubRepo": "ragtux/Scoria",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "components",
+        "media-creative"
+      ]
+    },
+    {
+      "name": "Scratchpad",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/the-inconvenience-store/scratchpad",
+      "githubRepo": "the-inconvenience-store/scratchpad",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "components",
+        "database"
+      ]
+    },
+    {
+      "name": "Seesvee",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/dctanner/seesvee",
+      "githubRepo": "dctanner/seesvee",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "Skwir",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/skwir-org/skwir",
+      "githubRepo": "skwir-org/skwir",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "media-creative",
+        "headless"
+      ]
+    },
+    {
+      "name": "Spool",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/wes/spool",
+      "githubRepo": "wes/spool",
+      "tier": "community",
+      "gpuiWebReadiness": "web-native",
+      "signals": [
+        "wasm-web"
+      ]
+    },
+    {
+      "name": "Steward",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/iFence/steward",
+      "githubRepo": "iFence/steward",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "components"
+      ]
+    },
+    {
+      "name": "Traydex",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/ipavlin98/traydex",
+      "githubRepo": "ipavlin98/traydex",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "Vellum",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/wzzc-dev/vellum",
+      "githubRepo": "wzzc-dev/vellum",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "components",
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "zex",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/shdwmtr/zex",
+      "githubRepo": "shdwmtr/zex",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "Zorite",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/packetThrower/zorite",
+      "githubRepo": "packetThrower/zorite",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "components"
+      ]
+    },
+    {
+      "name": "Cadence",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/infomiho/cadence",
+      "githubRepo": "infomiho/cadence",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "media-creative"
+      ]
+    },
+    {
+      "name": "Cap",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/CapSoftware/Cap",
+      "githubRepo": "CapSoftware/Cap",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "editor-ide",
+        "media-creative"
+      ]
+    },
+    {
+      "name": "Futureboard Studio",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/futureboard/Futureboard",
+      "githubRepo": "futureboard/Futureboard",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "media-creative"
+      ]
+    },
+    {
+      "name": "Heronite",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/RafaelGoulartB/Heronite",
+      "githubRepo": "RafaelGoulartB/Heronite",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "media-creative",
+        "headless"
+      ]
+    },
+    {
+      "name": "hummingbird",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/hummingbird-player/hummingbird",
+      "githubRepo": "hummingbird-player/hummingbird",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "media-creative"
+      ]
+    },
+    {
+      "name": "Irori",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/irori-app/irori",
+      "githubRepo": "irori-app/irori",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "media-creative",
+        "headless"
+      ]
+    },
+    {
+      "name": "Kiri",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/Moltenship/kiri",
+      "githubRepo": "Moltenship/kiri",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "media-creative"
+      ]
+    },
+    {
+      "name": "kōan",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/radiosilence/koan",
+      "githubRepo": "radiosilence/koan",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent",
+        "terminal",
+        "media-creative",
+        "mobile",
+        "headless"
+      ]
+    },
+    {
+      "name": "Lumia",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/iFence/Lumia",
+      "githubRepo": "iFence/Lumia",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "components",
+        "media-creative"
+      ]
+    },
+    {
+      "name": "Monocurl",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/monocurl/monocurl",
+      "githubRepo": "monocurl/monocurl",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "media-creative"
+      ]
+    },
+    {
+      "name": "nie",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/aphrody-labs/nie",
+      "githubRepo": "aphrody-labs/nie",
+      "tier": "aphrody-labs",
+      "gpuiWebReadiness": "web-native",
+      "signals": [
+        "wgpu",
+        "wasm-web",
+        "media-creative"
+      ]
+    },
+    {
+      "name": "opencut",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/waterblower/opencut",
+      "githubRepo": "waterblower/opencut",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "editor-ide",
+        "media-creative"
+      ]
+    },
+    {
+      "name": "Pawse",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/popovpsk/pawse",
+      "githubRepo": "popovpsk/pawse",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "media-creative"
+      ]
+    },
+    {
+      "name": "reveal",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/knst0/reveal",
+      "githubRepo": "knst0/reveal",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "media-creative"
+      ]
+    },
+    {
+      "name": "rox",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/zealsprince/rox",
+      "githubRepo": "zealsprince/rox",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "media-creative"
+      ]
+    },
+    {
+      "name": "Shokirei",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/kakilangit/shokirei",
+      "githubRepo": "kakilangit/shokirei",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "media-creative"
+      ]
+    },
+    {
+      "name": "Sonora",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/sonorahq/sonora",
+      "githubRepo": "sonorahq/sonora",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "media-creative"
+      ]
+    },
+    {
+      "name": "Still",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/alex-hjkl/still",
+      "githubRepo": "alex-hjkl/still",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "media-creative"
+      ]
+    },
+    {
+      "name": "sukusho",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/ssut/sukusho",
+      "githubRepo": "ssut/sukusho",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "media-creative"
+      ]
+    },
+    {
+      "name": "Tayf",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/amr3k/tayf",
+      "githubRepo": "amr3k/tayf",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "media-creative"
+      ]
+    },
+    {
+      "name": "Vartex",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://vartex.app/",
+      "githubRepo": null,
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "media-creative"
+      ]
+    },
+    {
+      "name": "vleer",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/vleerapp/vleer",
+      "githubRepo": "vleerapp/vleer",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "media-creative"
+      ]
+    },
+    {
+      "name": "bandmeter",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/emamoah/bandmeter",
+      "githubRepo": "emamoah/bandmeter",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "Bluet",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/suryavamsi6/bluet",
+      "githubRepo": "suryavamsi6/bluet",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "media-creative"
+      ]
+    },
+    {
+      "name": "clp",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/lostf1sh/clp",
+      "githubRepo": "lostf1sh/clp",
+      "tier": "community",
+      "gpuiWebReadiness": "wgpu-portable",
+      "signals": [
+        "wgpu",
+        "media-creative"
+      ]
+    },
+    {
+      "name": "CLV3000-Plus",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/sopaco/CLV3000-Plus",
+      "githubRepo": "sopaco/CLV3000-Plus",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "mcp-agent"
+      ]
+    },
+    {
+      "name": "disktree",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/tobi/disktree",
+      "githubRepo": "tobi/disktree",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "omarchist",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/tahayvr/omarchist",
+      "githubRepo": "tahayvr/omarchist",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "OpenLogi",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/AprilNEA/OpenLogi",
+      "githubRepo": "AprilNEA/OpenLogi",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "packwing",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/hivepaas/packwing",
+      "githubRepo": "hivepaas/packwing",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "picoforge",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/librekeys/picoforge",
+      "githubRepo": "librekeys/picoforge",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "PoE2 Oracle",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/mttzzz/poe2-oracle",
+      "githubRepo": "mttzzz/poe2-oracle",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "Rind",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/ahjdzx/rind",
+      "githubRepo": "ahjdzx/rind",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "ropy",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/StudentWeis/ropy",
+      "githubRepo": "StudentWeis/ropy",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "rustat",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/salman0ansari/rustat",
+      "githubRepo": "salman0ansari/rustat",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "sysman",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/mah3uz/sysman",
+      "githubRepo": "mah3uz/sysman",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "headless"
+      ]
+    },
+    {
+      "name": "WSL2-HyperV-Firewall-Manager",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/ssut/WSL2-HyperV-Firewall-Manager",
+      "githubRepo": "ssut/WSL2-HyperV-Firewall-Manager",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "Xrose",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/zuoxinyu/xrose",
+      "githubRepo": "zuoxinyu/xrose",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "gpui-base64",
+      "category": "Apps",
+      "subcategory": "Demos & Examples",
+      "url": "https://github.com/badgooooor/gpui-base64",
+      "githubRepo": "badgooooor/gpui-base64",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": [
+        "components"
+      ]
+    },
+    {
+      "name": "gpui-calculator",
+      "category": "Apps",
+      "subcategory": "Demos & Examples",
+      "url": "https://github.com/kriskw1999/gpui-calculator",
+      "githubRepo": "kriskw1999/gpui-calculator",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "gpui-list",
+      "category": "Apps",
+      "subcategory": "Demos & Examples",
+      "url": "https://github.com/duanebester/gpui-list",
+      "githubRepo": "duanebester/gpui-list",
+      "tier": "community",
+      "gpuiWebReadiness": "desktop-bound",
+      "signals": []
+    },
+    {
+      "name": "adabraka-ui",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/Augani/adabraka-ui",
+      "githubRepo": "Augani/adabraka-ui",
+      "tier": "community",
+      "gpuiWebReadiness": "headless-portable",
+      "signals": []
+    },
+    {
+      "name": "aphrody-craft-gpui",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/aphrody-labs/aphrody-kit",
+      "githubRepo": "aphrody-labs/aphrody-kit",
+      "tier": "aphrody-labs",
+      "gpuiWebReadiness": "web-native",
+      "signals": [
+        "wgpu",
+        "wasm-web",
+        "headless"
+      ]
+    },
+    {
+      "name": "Base GPUI",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/LukeTandjung/base-gpui",
+      "githubRepo": "LukeTandjung/base-gpui",
+      "tier": "community",
+      "gpuiWebReadiness": "wgpu-portable",
+      "signals": [
+        "components",
+        "headless"
+      ]
+    },
+    {
+      "name": "Bezel",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/crabtalk/bezel",
+      "githubRepo": "crabtalk/bezel",
+      "tier": "community",
+      "gpuiWebReadiness": "wgpu-portable",
+      "signals": [
+        "components",
+        "headless"
+      ]
+    },
+    {
+      "name": "declarative-gpui",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/DevPlus31/declarative-gpui",
+      "githubRepo": "DevPlus31/declarative-gpui",
+      "tier": "community",
+      "gpuiWebReadiness": "headless-portable",
+      "signals": []
+    },
+    {
+      "name": "Ely GPUI Component",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/ELY-Open-Source/Ely-GPUI-Components",
+      "githubRepo": "ELY-Open-Source/Ely-GPUI-Components",
+      "tier": "community",
+      "gpuiWebReadiness": "web-native",
+      "signals": [
+        "wasm-web",
+        "components",
+        "headless"
+      ]
+    },
+    {
+      "name": "ferrum-flow",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/tu6ge/ferrum-flow",
+      "githubRepo": "tu6ge/ferrum-flow",
+      "tier": "community",
+      "gpuiWebReadiness": "headless-portable",
+      "signals": [
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "gpui-component",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/longbridge/gpui-component",
+      "githubRepo": "longbridge/gpui-component",
+      "tier": "community",
+      "gpuiWebReadiness": "wgpu-portable",
+      "signals": [
+        "components"
+      ]
+    },
+    {
+      "name": "gpui-d3rs",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/pierreaubert/sotf/tree/master/gpui-d3rs",
+      "githubRepo": "pierreaubert/sotf",
+      "tier": "community",
+      "gpuiWebReadiness": "wgpu-portable",
+      "signals": [
+        "headless"
+      ]
+    },
+    {
+      "name": "gpui-flow",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/pacifio/gpui-flow",
+      "githubRepo": "pacifio/gpui-flow",
+      "tier": "community",
+      "gpuiWebReadiness": "headless-portable",
+      "signals": [
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "gpui-form",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/stayhydated/gpui-form",
+      "githubRepo": "stayhydated/gpui-form",
+      "tier": "community",
+      "gpuiWebReadiness": "wgpu-portable",
+      "signals": [
+        "components"
+      ]
+    },
+    {
+      "name": "gpui-hooks",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/leset0ng/gpui-hooks",
+      "githubRepo": "leset0ng/gpui-hooks",
+      "tier": "community",
+      "gpuiWebReadiness": "headless-portable",
+      "signals": []
+    },
+    {
+      "name": "gpui-kit-grid",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/GigLaboCom/gpui-kit-grid",
+      "githubRepo": "GigLaboCom/gpui-kit-grid",
+      "tier": "community",
+      "gpuiWebReadiness": "headless-portable",
+      "signals": []
+    },
+    {
+      "name": "gpui-maps",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/swatmobility/gpui-maps",
+      "githubRepo": "swatmobility/gpui-maps",
+      "tier": "community",
+      "gpuiWebReadiness": "headless-portable",
+      "signals": [
+        "media-creative"
+      ]
+    },
+    {
+      "name": "gpui-mobile",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/itsbalamurali/gpui-mobile",
+      "githubRepo": "itsbalamurali/gpui-mobile",
+      "tier": "community",
+      "gpuiWebReadiness": "wgpu-portable",
+      "signals": [
+        "wgpu",
+        "mobile"
+      ]
+    },
+    {
+      "name": "gpui-nav",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/benodiwal/gpui-nav",
+      "githubRepo": "benodiwal/gpui-nav",
+      "tier": "community",
+      "gpuiWebReadiness": "wgpu-portable",
+      "signals": [
+        "headless"
+      ]
+    },
+    {
+      "name": "gpui-ohos",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/ohos-rs/gpui-ohos",
+      "githubRepo": "ohos-rs/gpui-ohos",
+      "tier": "community",
+      "gpuiWebReadiness": "headless-portable",
+      "signals": []
+    },
+    {
+      "name": "gpui-pdf",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/packetThrower/zorite/tree/main/crates/gpui-pdf",
+      "githubRepo": "packetThrower/zorite",
+      "tier": "community",
+      "gpuiWebReadiness": "headless-portable",
+      "signals": [
+        "media-creative"
+      ]
+    },
+    {
+      "name": "gpui-px",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/pierreaubert/sotf/tree/master/gpui-px",
+      "githubRepo": "pierreaubert/sotf",
+      "tier": "community",
+      "gpuiWebReadiness": "wgpu-portable",
+      "signals": [
+        "headless"
+      ]
+    },
+    {
+      "name": "gpui-router",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/justjavac/gpui-router",
+      "githubRepo": "justjavac/gpui-router",
+      "tier": "community",
+      "gpuiWebReadiness": "headless-portable",
+      "signals": []
+    },
+    {
+      "name": "gpui-storybook",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/stayhydated/gpui-storybook",
+      "githubRepo": "stayhydated/gpui-storybook",
+      "tier": "community",
+      "gpuiWebReadiness": "wgpu-portable",
+      "signals": [
+        "headless"
+      ]
+    },
+    {
+      "name": "gpui-symbols",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/AprilNEA/gpui-symbols",
+      "githubRepo": "AprilNEA/gpui-symbols",
+      "tier": "community",
+      "gpuiWebReadiness": "wgpu-portable",
+      "signals": [
+        "components"
+      ]
+    },
+    {
+      "name": "gpui-tea",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/inkwadra/gpui-tea",
+      "githubRepo": "inkwadra/gpui-tea",
+      "tier": "community",
+      "gpuiWebReadiness": "headless-portable",
+      "signals": []
+    },
+    {
+      "name": "gpui-video-player",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/cijiugechu/gpui-video-player",
+      "githubRepo": "cijiugechu/gpui-video-player",
+      "tier": "community",
+      "gpuiWebReadiness": "headless-portable",
+      "signals": [
+        "media-creative"
+      ]
+    },
+    {
+      "name": "gpui-whiteboard",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/packetThrower/zorite/tree/main/crates/gpui-whiteboard",
+      "githubRepo": "packetThrower/zorite",
+      "tier": "community",
+      "gpuiWebReadiness": "headless-portable",
+      "signals": [
+        "media-creative"
+      ]
+    },
+    {
+      "name": "gpuicn",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/karyalabs/gpuicn",
+      "githubRepo": "karyalabs/gpuicn",
+      "tier": "community",
+      "gpuiWebReadiness": "wgpu-portable",
+      "signals": [
+        "components",
+        "headless"
+      ]
+    },
+    {
+      "name": "GPUIX",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/remorses/gpuix",
+      "githubRepo": "remorses/gpuix",
+      "tier": "community",
+      "gpuiWebReadiness": "wgpu-portable",
+      "signals": [
+        "wgpu"
+      ]
+    },
+    {
+      "name": "guise",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/wess/guise",
+      "githubRepo": "wess/guise",
+      "tier": "community",
+      "gpuiWebReadiness": "wgpu-portable",
+      "signals": [
+        "components",
+        "headless"
+      ]
+    },
+    {
+      "name": "HIG for GPUI",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/lavs9/hig-gpui",
+      "githubRepo": "lavs9/hig-gpui",
+      "tier": "community",
+      "gpuiWebReadiness": "headless-portable",
+      "signals": []
+    },
+    {
+      "name": "plotters-gpui",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/JakkuSakura/plotters-gpui",
+      "githubRepo": "JakkuSakura/plotters-gpui",
+      "tier": "community",
+      "gpuiWebReadiness": "headless-portable",
+      "signals": []
+    },
+    {
+      "name": "ratex-gpui",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/packetThrower/zorite/tree/main/crates/ratex-gpui",
+      "githubRepo": "packetThrower/zorite",
+      "tier": "community",
+      "gpuiWebReadiness": "headless-portable",
+      "signals": [
+        "editor-ide"
+      ]
+    },
+    {
+      "name": "rhythm-gpui",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/P233/rhythm-gpui",
+      "githubRepo": "P233/rhythm-gpui",
+      "tier": "community",
+      "gpuiWebReadiness": "headless-portable",
+      "signals": []
+    },
+    {
+      "name": "Zopra",
+      "category": "Libraries",
+      "subcategory": null,
+      "url": "https://github.com/ppmpreetham/zopra",
+      "githubRepo": "ppmpreetham/zopra",
+      "tier": "community",
+      "gpuiWebReadiness": "headless-portable",
+      "signals": []
+    },
+    {
+      "name": "create-gpui-app",
+      "category": "Tooling",
+      "subcategory": null,
+      "url": "https://github.com/zed-industries/create-gpui-app",
+      "githubRepo": "zed-industries/create-gpui-app",
+      "tier": "zed-official",
+      "gpuiWebReadiness": "headless-portable",
+      "signals": []
+    },
+    {
+      "name": "Crepuscularity",
+      "category": "Tooling",
+      "subcategory": null,
+      "url": "https://github.com/tschk/crepuscularity",
+      "githubRepo": "tschk/crepuscularity",
+      "tier": "community",
+      "gpuiWebReadiness": "web-native",
+      "signals": [
+        "wasm-web",
+        "terminal",
+        "mobile"
+      ]
+    },
+    {
+      "name": "GPUI Kit Canvas",
+      "category": "Tooling",
+      "subcategory": null,
+      "url": "https://github.com/JetSquirrel/gpui-kit-canvas",
+      "githubRepo": "JetSquirrel/gpui-kit-canvas",
+      "tier": "community",
+      "gpuiWebReadiness": "web-native",
+      "signals": [
+        "wasm-web",
+        "media-creative"
+      ]
+    },
+    {
+      "name": "gpui-agent",
+      "category": "Tooling",
+      "subcategory": null,
+      "url": "https://github.com/wsp-labs/gpui-agent",
+      "githubRepo": "wsp-labs/gpui-agent",
+      "tier": "community",
+      "gpuiWebReadiness": "headless-portable",
+      "signals": [
+        "mcp-agent",
+        "headless"
+      ]
+    },
+    {
+      "name": "gpui-devtools",
+      "category": "Tooling",
+      "subcategory": null,
+      "url": "https://github.com/joris-gallot/gpui-devtools",
+      "githubRepo": "joris-gallot/gpui-devtools",
+      "tier": "community",
+      "gpuiWebReadiness": "headless-portable",
+      "signals": [
+        "components"
+      ]
+    },
+    {
+      "name": "gpui-scan",
+      "category": "Tooling",
+      "subcategory": null,
+      "url": "https://github.com/encryptedbusiness/gpui-scan",
+      "githubRepo": "encryptedbusiness/gpui-scan",
+      "tier": "community",
+      "gpuiWebReadiness": "headless-portable",
+      "signals": [
+        "components"
+      ]
+    },
+    {
+      "name": "Rake",
+      "category": "Tooling",
+      "subcategory": null,
+      "url": "https://github.com/1bye/rake",
+      "githubRepo": "1bye/rake",
+      "tier": "community",
+      "gpuiWebReadiness": "web-native",
+      "signals": [
+        "wasm-web",
+        "mcp-agent",
+        "headless"
+      ]
+    },
+    {
+      "name": "React Native GPUI",
+      "category": "Tooling",
+      "subcategory": null,
+      "url": "https://github.com/nucleus-os/nucleus",
+      "githubRepo": "nucleus-os/nucleus",
+      "tier": "community",
+      "gpuiWebReadiness": "headless-portable",
+      "signals": []
+    },
+    {
+      "name": "Duane Bester - Rust Streams",
+      "category": "Resources",
+      "subcategory": null,
+      "url": "https://www.youtube.com/playlist?list=PLzIkykhdNahwxfVbxgZR69TQSsJc-6Rqq",
+      "githubRepo": null,
+      "tier": "community",
+      "gpuiWebReadiness": "non-code",
+      "signals": []
+    },
+    {
+      "name": "gpui-book",
+      "category": "Resources",
+      "subcategory": null,
+      "url": "https://github.com/MatinAniss/gpui-book",
+      "githubRepo": "MatinAniss/gpui-book",
+      "tier": "community",
+      "gpuiWebReadiness": "non-code",
+      "signals": []
+    }
+  ]
+}
